@@ -2,7 +2,7 @@
 name = "service-portal-state"
 description = "Web-portal state management service."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = "~=3.15.0" # "~=" so that Renovate bumps it
 dynamic = ["version"]
 
 #===============================================================================
@@ -57,9 +57,6 @@ src = ["app"]
 # Same as Black.
 line-length = 100
 indent-width = 4
-
-# Assume Python 3.14
-target-version = "py314"
 
 #------------------------------------------------------------------------------
 # Linting configuration
