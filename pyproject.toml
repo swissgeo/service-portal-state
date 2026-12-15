@@ -2,7 +2,7 @@
 name = "service-portal-state"
 description = "Web-portal state management service."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = "~=3.15.0" # "~=" so that Renovate bumps it
 dynamic = ["version"]
 
 #===============================================================================
@@ -22,7 +22,7 @@ dependencies = [
     "pydantic-settings~=2.13",
     "pyyaml~=6.0",
     "types-aiobotocore[dynamodb]~=3.4",
-    "uvloop~=0.23.0",
+    "uvloop~=0.24.0",
 ]
 
 [dependency-groups]
@@ -57,9 +57,6 @@ src = ["app"]
 # Same as Black.
 line-length = 100
 indent-width = 4
-
-# Assume Python 3.14
-target-version = "py314"
 
 #------------------------------------------------------------------------------
 # Linting configuration
@@ -140,6 +137,7 @@ exclude = []
 pythonpath = ["app"]
 python_files = ["test_*.py"]
 addopts = []
+asyncio_default_fixture_loop_scope = "function"
 
 #==============================================================================
 # Coverage configuration
