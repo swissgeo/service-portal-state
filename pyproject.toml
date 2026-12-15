@@ -137,6 +137,7 @@ exclude = []
 pythonpath = ["app"]
 python_files = ["test_*.py"]
 addopts = []
+asyncio_default_fixture_loop_scope = "function"
 
 #==============================================================================
 # Coverage configuration
